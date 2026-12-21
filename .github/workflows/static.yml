@@ -27,3 +27,14 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: haskell-miso/setup-miso@v1
+      with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
