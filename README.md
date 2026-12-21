@@ -1,9 +1,5 @@
-# counter
+# Contador de Truco
 
-A [miso](https://haskell-miso.org) app.
+Una aplicacion de [miso](https://haskell-miso.org).
 
-```
-miso build      # public/index.js, next to static/
-```
-
-Then serve `public/` with any web server.
+PWA para instalar y usar sin adds
