@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: haskell-miso/setup-miso@v1
-      with:
+        with:
           path: public
   deploy:
     needs: build
