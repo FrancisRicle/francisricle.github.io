@@ -1,0 +1,44 @@
+body {
+  font-family: monospace;
+  margin:0;
+  padding:0;
+  background-color: #016701;
+  color: #e5e5e5;
+}
+h1, h2, h3, h4 {
+  display: flex;
+  justify-content: center;
+}
+div.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+button.btn {
+  font-size: 3rem;
+  color: #e5e5e5;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+#app {
+  display: flex;
+  min-height: min(100vh, 50rem);
+}
+
+div.counter {
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-between; 
+  min-height: min(80vh, 35rem);
+}
+
+div.board {
+  display: flex; 
+  gap: 0.5rem; 
+  justify-content: center; 
+  flex-wrap: wrap; 
+  min-height: 100px;
+}
