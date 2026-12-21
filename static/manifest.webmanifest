@@ -1,0 +1,10 @@
+{
+  "name": "Contador Truco",
+  "short_name": "TruCont",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "icons": [
+    { "src": "/icons/manifest-icon-512.maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
